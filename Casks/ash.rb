@@ -1,6 +1,6 @@
 cask "ash" do
-  version "0.4.0"
-  sha256 "b1c49abc843f60e34c53328a3afbe69b984c2bd018af51eb100ed2543f54de31"
+  version "0.4.1"
+  sha256 "dff4f4fd1f78fa182d9bd5004d93f863c2af408592a5c3d8d2fcbedc07a2c106"
 
   url "https://github.com/brandraft/ash/releases/download/v#{version}/Ash.dmg"
   name "Ash"
